@@ -1,3 +1,6 @@
+vim-goiferr-snippets
+====================
+
 vim-goiferr-snippets is a plugin that adds snippets that complement Go's return value. Support for UltiSnips and neosnippet.
 
 ![demo](https://raw.github.com/wiki/nametake/vim-goiferr-snippets/img/demo.gif)
@@ -19,7 +22,7 @@ If you need, you can customize the last error of the iiferr to complement.
 For UltiSnips, define your favorite snippet as follows.
 
 ```
-snippet iferfav "Error return" b
+snippet iferfav "Favorite error return" b
 if err != nil {
 	`!v goiferrsnippets#goiferr('your_favorite_snippet_lib.Wrap(err, "${1}")}')`
 }
